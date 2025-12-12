@@ -13,7 +13,7 @@ public class CaesarCipherTest {
     @Test
     public void testKeyGreaterThanAlphabet() {
         CaesarCipher c = new CaesarCipher();
-        assertEquals("bcd", c.encrypt("xyz", 30));  // 30 % 26 = 4
+        assertEquals("bcd", c.encrypt("xyz", 30));
     }
 
     @Test
